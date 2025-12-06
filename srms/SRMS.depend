@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1764960018 source:c:\users\macqf\onedrive\desktop\documents\srmsproject\srms\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
